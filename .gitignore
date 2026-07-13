@@ -1,0 +1,7 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+
+mario_ddqn.pt
+best_model.pt
